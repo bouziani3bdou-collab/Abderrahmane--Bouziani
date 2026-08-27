@@ -1,0 +1,148 @@
+:root {
+    --bg-color: #121212;
+    --card-bg: #1e1e1e;
+    --text-color: #ffffff;
+    --primary-red: #e50914;
+    --hover-red: #b80710;
+    --border-color: #333333;
+    --navbar-bg: #000000;
+}
+
+body.light-mode {
+    --bg-color: #f4f4f4;
+    --card-bg: #ffffff;
+    --text-color: #121212;
+    --border-color: #dddddd;
+    --navbar-bg: #1a1a1a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    background-color: var(--navbar-bg);
+    border-bottom: 2px solid var(--primary-red);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(229, 9, 20, 0.2);
+}
+
+.navbar .logo {
+    color: var(--primary-red);
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.navbar-controls {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.navbar-controls select, .theme-btn {
+    background-color: #2a2a2a;
+    color: #fff;
+    border: 1px solid var(--primary-red);
+    padding: 6px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.theme-btn:hover, .navbar-controls select:hover {
+    background-color: var(--primary-red);
+}
+
+.container {
+    max-width: 450px;
+    margin: 50px auto;
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+    width: 90%;
+}
+
+h2 {
+    color: var(--primary-red);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-radius: 5px;
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--primary-red);
+}
+
+button[type="submit"] {
+    background-color: var(--primary-red);
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--hover-red);
+}
+
+.links {
+    margin-top: 15px;
+    text-align: center;
+}
+
+.links a {
+    color: var(--primary-red);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.alert-danger {
+    background-color: rgba(229, 9, 20, 0.2);
+    border: 1px solid var(--primary-red);
+    color: #ff4d4d;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin-bottom: 15px;
+}
